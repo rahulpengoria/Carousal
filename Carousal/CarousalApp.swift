@@ -11,7 +11,6 @@ import SwiftUI
 struct CarousalApp: App {
     var body: some Scene {
         WindowGroup {
-            Rectangle().fill(.blue)
             CarousalView(images: ["barcelona",
                                   "dubai",
                                   "london",
